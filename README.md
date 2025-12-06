@@ -4,7 +4,7 @@
 **Work in progress**
 
 ## Готові сторінки
-- [x] Array expressions → [array-expressions.ua.adoc](array-expressions.ua.adoc)
+- [x] Array expressions - [array-expressions.ua.adoc](array-expressions.ua.adoc)
 - [ ] Functions & closures
 - [ ] Modules & imports
 - [ ] Traits & generics
@@ -12,7 +12,7 @@
 - [ ] More coming soon…
 
 ## Джерело
-→ [starkware-libs/cairo → docs](https://github.com/starkware-libs/cairo/tree/main/docs)
+* [starkware-libs/cairo - docs](https://github.com/starkware-libs/cairo/tree/main/docs)
 
 ## Як допомогти
 1. Форкни цей репозиторій  
